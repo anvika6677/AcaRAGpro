@@ -1,0 +1,17 @@
+# IDE
+.vscode/
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# ChromaDB
+python-ai/chroma_db_new/
+
+# Cache files
+python-ai/cache/exact_store.json
+python-ai/cache/semantic_store.json
